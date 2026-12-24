@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find thoughtfully selected products across every category." />
+    <title>Picksy - Smart Picks for Everyday Life</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e66a3c'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='38' font-style='italic' fill='white'%3EP%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="promo">
+      <p>Fresh picks added every week</p>
+      <button class="promo-close" aria-label="Close announcement">&times;</button>
+    </div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="Picksy home">
+        <span class="brand-mark">P</span>
+        <span>Picksy</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="#">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Best sellers</a>
+        <a href="#deals">Deals</a>
+      </nav>
+      <button class="search-toggle" aria-label="Open search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">Discover. Compare. Choose.</span>
+          <h1>Good finds for<br /><em>everyday life.</em></h1>
+          <p>Curated products worth bringing home, all in one place.</p>
+          <a class="primary-button" href="#featured">Explore products <span>&rarr;</span></a>
+        </div>
+        <div class="hero-gallery" aria-label="Featured shopping categories">
+          <figure class="hero-card hero-card-main">
+            <figcaption>
+              <span>Home</span>
+              <strong>For your space</strong>
+            </figcaption>
+          </figure>
+          <figure class="hero-card hero-card-small" aria-label="Modern wrist watch"></figure>
+        </div>
+      </section>
+
+      <section class="category-strip" id="categories" aria-label="Product categories">
+        <button class="category active" data-category="All"><span>&#9638;</span>All</button>
+        <button class="category" data-category="Home"><span>&#8962;</span>Home</button>
+        <button class="category" data-category="Tech"><span>&#9673;</span>Tech</button>
+        <button class="category" data-category="Fashion"><span>&#10022;</span>Fashion</button>
+        <button class="category" data-category="Wellness"><span>&#10087;</span>Wellness</button>
+      </section>
+
+      <section class="products-section" id="featured">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">The Picksy edit</span>
+            <h2>Popular right now</h2>
+          </div>
+          <a href="#featured">View all <span>&rarr;</span></a>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="deal-banner" id="deals">
+        <div>
+          <span class="eyebrow">This week's favorite</span>
+          <h2>Small upgrade,<br />big difference.</h2>
+        </div>
+        <a class="light-button" href="#">Shop the edit <span>&rarr;</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark">P</span><span>Picksy</span></a>
+      <p>As an Amazon Associate, we earn from qualifying purchases.</p>
+    </footer>
+
+    <div class="search-panel" aria-hidden="true">
+      <button class="search-close" aria-label="Close search">&times;</button>
+      <label for="searchInput">What are you looking for?</label>
+      <input id="searchInput" type="search" placeholder="Search products..." />
+      <div class="search-results"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
